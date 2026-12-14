@@ -1,7 +1,11 @@
 User-agent: Googlebot
+Disallow: /*/README.md
+Disallow: /README.md
 Allow: /
 
 User-agent: Bingbot
+Disallow: /*/README.md
+Disallow: /README.md
 Allow: /
 
 User-agent: *
